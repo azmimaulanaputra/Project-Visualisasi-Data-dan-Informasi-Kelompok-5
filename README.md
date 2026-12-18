@@ -13,3 +13,8 @@ Anggota Kelompok:
 4. Joule Darban Putranto 	(K1D025097)
 5. Azmi Maulana Putra		(K1D025111)
 
+# Dokumentasi Proyek
+
+Proyek ini disusun sebagai bentuk penerapan visualisasi data untuk menggambarkan kondisi ketenagakerjaan di Indonesia berdasarkan indikator Tingkat Pengangguran Terbuka (TPT) dan rata-rata upah/gaji bersih sebulan menurut provinsi tahun 2024.
+
+Visualisasi data dibuat menggunakan bahasa pemrograman R untuk membantu memahami pola, persebaran, serta perbandingan kondisi ketenagakerjaan di Indonesia.
